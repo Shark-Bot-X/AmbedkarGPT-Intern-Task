@@ -1,0 +1,1216 @@
+{
+  "aggregated": {
+    "chunk_setting": "medium_500_600_chunks_12",
+    "num_chunks": 12,
+    "questions": 25,
+    "hit_rate": 0.88,
+    "mrr": 0.7093333333333334,
+    "precision_at_k": 0.44800000000000006,
+    "avg_rouge_l": 0.29613212513341636,
+    "avg_bleu": 0.11121579982283797,
+    "avg_cosine_similarity": 0.558879683097572,
+    "avg_faithfulness_proxy": 0.18904381756785546
+  },
+  "per_question": [
+    {
+      "id": 1,
+      "question": "What is the real remedy for caste system according to Document 1?",
+      "reference": "The real remedy is to destroy the belief in the sanctity of the shastras.",
+      "reference_doc": "speech1.txt",
+      "retrieved_top_k": [
+        {
+          "chunk_id": "speech1.txt:0",
+          "doc_id": "speech1.txt",
+          "text": "The real remedy is to destroy the belief in the sanctity of the shastras. How do you expect to succeed if you allow the shastras to\ncontinue to be held as sacred and infallible? You must take a stand against the scriptures. Either you must stop the practice of\ncaste or you must stop believing in the shastras. You cannot have both. The problem of caste is not a problem of social reform. It\nis a problem of overthrowing the authority of the shastras. So long as people believe in the sanctity of the shastras, they will\nnever be able to get rid of caste.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech1.txt:0",
+          "doc_id": "speech1.txt",
+          "text": "The real remedy is to destroy the belief in the sanctity of the shastras. How do you expect to succeed if you allow the shastras to\ncontinue to be held as sacred and infallible? You must take a stand against the scriptures. Either you must stop the practice of\ncaste or you must stop believing in the shastras. You cannot have both. The problem of caste is not a problem of social reform. It\nis a problem of overthrowing the authority of the shastras. So long as people believe in the sanctity of the shastras, they will\nnever be able to get rid of caste.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech6.txt:0",
+          "doc_id": "speech6.txt",
+          "text": "The untouchables are not a caste. They are a class. They are the broken men of Indian society. They were the original inhabitants\nof India who were defeated and subjugated by the invading Aryans. The untouchables were forced to live outside the village. They were denied the right to education. They were denied the right to property. They were condemned to do menial work. The solution to the problem of untouchability lies in the annihilation of caste. The untouchables must fight for their rights. They\nmust organize themselves. They must educate their children.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech6.txt:0",
+          "doc_id": "speech6.txt",
+          "text": "The untouchables are not a caste. They are a class. They are the broken men of Indian society. They were the original inhabitants\nof India who were defeated and subjugated by the invading Aryans. The untouchables were forced to live outside the village. They were denied the right to education. They were denied the right to property. They were condemned to do menial work. The solution to the problem of untouchability lies in the annihilation of caste. The untouchables must fight for their rights. They\nmust organize themselves. They must educate their children.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech1.txt:1",
+          "doc_id": "speech1.txt",
+          "text": "The work of social reform is like the work of a gardener who is constantly pruning the leaves and\nbranches of a tree without ever attacking the roots. The real enemy is the belief in the shastras. What is your ideal society? My ideal society would be based on liberty, equality, and fraternity. I do not want to be the slave of\ntradition. I do not want to be the slave of others. I want to be free. I want to be equal. I want to be fraternal. This is my ideal. And\nthis ideal can be realized only through the abolition of caste.",
+          "score": null
+        }
+      ],
+      "retrieval_hit": 1,
+      "reciprocal_rank": 1.0,
+      "precision_at_k": 0.6,
+      "generated_answer": " The real remedy for the caste system according to Document 1 is the destruction of the belief in the sanctity of the shastras and overthrowing their authority, as this will lead to the annihilation of caste.",
+      "metrics": {
+        "rouge_l": 0.48,
+        "bleu": 0.22336785871125367,
+        "cosine_similarity": 0.7208715351419434,
+        "faithfulness_proxy": 0.25
+      }
+    },
+    {
+      "id": 2,
+      "question": "What does Ambedkar say about the Buddha's view on rituals in Document 2?",
+      "reference": "The Buddha was against ritualism, condemned sacrifices, rejected Vedic authority, denied prayer efficacy, and discarded gods.",
+      "reference_doc": "speech2.txt",
+      "retrieved_top_k": [
+        {
+          "chunk_id": "speech2.txt:0",
+          "doc_id": "speech2.txt",
+          "text": "The Buddha's Dhamma is the only religion which the world can have if the world is to become a society of free and equal men. The Dhamma is social. It is a code of moral conduct for society. The center of Dhamma is man and the relationship between man\nand man. What is Dhamma? The Dhamma is to avoid evil, to do good, and to purify the mind. This is the teaching of all Buddhas. The Buddha was against ritualism. He condemned the performance of sacrifices. He rejected the authority of the Vedas. He\ndenied the efficacy of prayers. He discarded the usefulness of gods. He emphasized the law of Karma.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech2.txt:0",
+          "doc_id": "speech2.txt",
+          "text": "The Buddha's Dhamma is the only religion which the world can have if the world is to become a society of free and equal men. The Dhamma is social. It is a code of moral conduct for society. The center of Dhamma is man and the relationship between man\nand man. What is Dhamma? The Dhamma is to avoid evil, to do good, and to purify the mind. This is the teaching of all Buddhas. The Buddha was against ritualism. He condemned the performance of sacrifices. He rejected the authority of the Vedas. He\ndenied the efficacy of prayers. He discarded the usefulness of gods. He emphasized the law of Karma.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech6.txt:0",
+          "doc_id": "speech6.txt",
+          "text": "The untouchables are not a caste. They are a class. They are the broken men of Indian society. They were the original inhabitants\nof India who were defeated and subjugated by the invading Aryans. The untouchables were forced to live outside the village. They were denied the right to education. They were denied the right to property. They were condemned to do menial work. The solution to the problem of untouchability lies in the annihilation of caste. The untouchables must fight for their rights. They\nmust organize themselves. They must educate their children.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech6.txt:0",
+          "doc_id": "speech6.txt",
+          "text": "The untouchables are not a caste. They are a class. They are the broken men of Indian society. They were the original inhabitants\nof India who were defeated and subjugated by the invading Aryans. The untouchables were forced to live outside the village. They were denied the right to education. They were denied the right to property. They were condemned to do menial work. The solution to the problem of untouchability lies in the annihilation of caste. The untouchables must fight for their rights. They\nmust organize themselves. They must educate their children.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech1.txt:0",
+          "doc_id": "speech1.txt",
+          "text": "The real remedy is to destroy the belief in the sanctity of the shastras. How do you expect to succeed if you allow the shastras to\ncontinue to be held as sacred and infallible? You must take a stand against the scriptures. Either you must stop the practice of\ncaste or you must stop believing in the shastras. You cannot have both. The problem of caste is not a problem of social reform. It\nis a problem of overthrowing the authority of the shastras. So long as people believe in the sanctity of the shastras, they will\nnever be able to get rid of caste.",
+          "score": null
+        }
+      ],
+      "retrieval_hit": 1,
+      "reciprocal_rank": 1.0,
+      "precision_at_k": 0.4,
+      "generated_answer": " The Buddha was against ritualism, as he condemned the performance of sacrifices and discarded their usefulness.",
+      "metrics": {
+        "rouge_l": 0.5625,
+        "bleu": 0.27278200342554276,
+        "cosine_similarity": 0.8693494783304163,
+        "faithfulness_proxy": 0.4375
+      }
+    },
+    {
+      "id": 3,
+      "question": "What two types of constitutional remedies does Ambedkar mention in Document 3?",
+      "reference": "Fundamental rights which are justiciable, and directive principles which are not justiciable.",
+      "reference_doc": "speech3.txt",
+      "retrieved_top_k": [
+        {
+          "chunk_id": "speech3.txt:0",
+          "doc_id": "speech3.txt",
+          "text": "The constitutional remedies for the protection of minorities are of two kinds. First, fundamental rights which are justiciable. Second, directive principles which are not justiciable. The fundamental rights must include the right to equality, the right to\nfreedom, the right against exploitation, and the right to constitutional remedies. These rights are necessary to protect the\nminorities against the tyranny of the majority. The Constitution is not a mere lawyers' document. It is a vehicle of life, and its spirit is always the spirit of age.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech3.txt:0",
+          "doc_id": "speech3.txt",
+          "text": "The constitutional remedies for the protection of minorities are of two kinds. First, fundamental rights which are justiciable. Second, directive principles which are not justiciable. The fundamental rights must include the right to equality, the right to\nfreedom, the right against exploitation, and the right to constitutional remedies. These rights are necessary to protect the\nminorities against the tyranny of the majority. The Constitution is not a mere lawyers' document. It is a vehicle of life, and its spirit is always the spirit of age.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech6.txt:1",
+          "doc_id": "speech6.txt",
+          "text": "They must enter the government services. They must use political\npower to protect their interests. The emancipation of the untouchables is impossible without political power.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech6.txt:1",
+          "doc_id": "speech6.txt",
+          "text": "They must enter the government services. They must use political\npower to protect their interests. The emancipation of the untouchables is impossible without political power.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech3.txt:1",
+          "doc_id": "speech3.txt",
+          "text": "The Constitution\nmust provide for economic democracy as well as political democracy. Political democracy cannot last unless there lies at the base\nof it social democracy. What does social democracy mean? It means a way of life which recognizes liberty, equality, and fraternity\nas the principles of life.",
+          "score": null
+        }
+      ],
+      "retrieval_hit": 1,
+      "reciprocal_rank": 1.0,
+      "precision_at_k": 0.6,
+      "generated_answer": " The two types of constitutional remedies mentioned by Ambedkar in the given context are:\n1. Justiciable fundamental rights (includes right to equality, right to freedom, right against exploitation, and right to constitutional remedies)\n2. Directive principles which are not justiciable",
+      "metrics": {
+        "rouge_l": 0.3461538461538462,
+        "bleu": 0.12666081076387806,
+        "cosine_similarity": 0.6523267482637395,
+        "faithfulness_proxy": 0.18181818181818182
+      }
+    },
+    {
+      "id": 4,
+      "question": "What personal experiences of untouchability does Ambedkar describe in Document 4?",
+      "reference": "Not allowed to drink from public wells, not allowed to enter temples, forced to live outside villages.",
+      "reference_doc": "speech4.txt",
+      "retrieved_top_k": [
+        {
+          "chunk_id": "speech6.txt:0",
+          "doc_id": "speech6.txt",
+          "text": "The untouchables are not a caste. They are a class. They are the broken men of Indian society. They were the original inhabitants\nof India who were defeated and subjugated by the invading Aryans. The untouchables were forced to live outside the village. They were denied the right to education. They were denied the right to property. They were condemned to do menial work. The solution to the problem of untouchability lies in the annihilation of caste. The untouchables must fight for their rights. They\nmust organize themselves. They must educate their children.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech6.txt:0",
+          "doc_id": "speech6.txt",
+          "text": "The untouchables are not a caste. They are a class. They are the broken men of Indian society. They were the original inhabitants\nof India who were defeated and subjugated by the invading Aryans. The untouchables were forced to live outside the village. They were denied the right to education. They were denied the right to property. They were condemned to do menial work. The solution to the problem of untouchability lies in the annihilation of caste. The untouchables must fight for their rights. They\nmust organize themselves. They must educate their children.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech4.txt:0",
+          "doc_id": "speech4.txt",
+          "text": "I was born in the untouchable community. I have faced the stigma of untouchability from my childhood. I know what it means to\nbe an untouchable. I know the humiliation, the insults, the injustices. I remember how we were not allowed to drink water from\nthe public well. I remember how we were not allowed to enter the temple. I remember how we were forced to live outside the\nvillage. Education is the key to liberation. Without education, the untouchables can never achieve their rightful place in society. I\nstruggled for education against all odds. I went to school sitting outside the classroom.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech4.txt:0",
+          "doc_id": "speech4.txt",
+          "text": "I was born in the untouchable community. I have faced the stigma of untouchability from my childhood. I know what it means to\nbe an untouchable. I know the humiliation, the insults, the injustices. I remember how we were not allowed to drink water from\nthe public well. I remember how we were not allowed to enter the temple. I remember how we were forced to live outside the\nvillage. Education is the key to liberation. Without education, the untouchables can never achieve their rightful place in society. I\nstruggled for education against all odds. I went to school sitting outside the classroom.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech6.txt:1",
+          "doc_id": "speech6.txt",
+          "text": "They must enter the government services. They must use political\npower to protect their interests. The emancipation of the untouchables is impossible without political power.",
+          "score": null
+        }
+      ],
+      "retrieval_hit": 1,
+      "reciprocal_rank": 0.3333333333333333,
+      "precision_at_k": 0.4,
+      "generated_answer": " Ambedkar describes his own experience of untouchability as a member of the community, including humiliation, insults, and injustices such as being denied access to public wells, temples, and living outside the village. He also mentions the difficulty in gaining education due to these social barriers.",
+      "metrics": {
+        "rouge_l": 0.22580645161290322,
+        "bleu": 0.025389610591655683,
+        "cosine_similarity": 0.4774503696410912,
+        "faithfulness_proxy": 0.02
+      }
+    },
+    {
+      "id": 5,
+      "question": "Why does Ambedkar believe Pakistan's creation was inevitable in Document 5?",
+      "reference": "Because Hindus and Muslims are two separate nations with different religions, cultures, and historical backgrounds who cannot live under one domination.",
+      "reference_doc": "speech5.txt",
+      "retrieved_top_k": [
+        {
+          "chunk_id": "speech5.txt:0",
+          "doc_id": "speech5.txt",
+          "text": "The Hindu-Muslim problem is fundamentally a problem of nationalities. The Hindus and Muslims are not two communities but\ntwo nations. They have different religions, different cultures, different languages, and different historical backgrounds. The\nMuslims have a consciousness of being a separate nation. They want to have their own homeland, their own national state. The creation of Pakistan is inevitable. The Muslims cannot live under Hindu domination. They must have a separate state where\nthey can develop according to their own culture and civilization. The unity of India is artificial.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech5.txt:0",
+          "doc_id": "speech5.txt",
+          "text": "The Hindu-Muslim problem is fundamentally a problem of nationalities. The Hindus and Muslims are not two communities but\ntwo nations. They have different religions, different cultures, different languages, and different historical backgrounds. The\nMuslims have a consciousness of being a separate nation. They want to have their own homeland, their own national state. The creation of Pakistan is inevitable. The Muslims cannot live under Hindu domination. They must have a separate state where\nthey can develop according to their own culture and civilization. The unity of India is artificial.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech5.txt:1",
+          "doc_id": "speech5.txt",
+          "text": "It was created by the British. Before\nthe British, India was never united. The partition of India is the only solution to the Hindu-Muslim problem.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech5.txt:1",
+          "doc_id": "speech5.txt",
+          "text": "It was created by the British. Before\nthe British, India was never united. The partition of India is the only solution to the Hindu-Muslim problem.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech2.txt:1",
+          "doc_id": "speech2.txt",
+          "text": "He taught that every man\nhas the power to shape his own destiny. He made man the master of his own fate.",
+          "score": null
+        }
+      ],
+      "retrieval_hit": 1,
+      "reciprocal_rank": 1.0,
+      "precision_at_k": 0.8,
+      "generated_answer": " Ambedkar believes that the creation of Pakistan is inevitable due to the Muslims having a separate national consciousness and wanting their own homeland and national state where they can develop according to their own culture and civilization, as they cannot live under Hindu domination. This stems from the differences in religions, cultures, languages, and historical backgrounds between Hindus and Muslims.",
+      "metrics": {
+        "rouge_l": 0.2222222222222222,
+        "bleu": 0.1235333868260852,
+        "cosine_similarity": 0.5877533477603629,
+        "faithfulness_proxy": 0.26153846153846155
+      }
+    },
+    {
+      "id": 6,
+      "question": "Who does Ambedkar call 'broken men' in Document 6 and why?",
+      "reference": "The untouchables, because they were original inhabitants defeated and subjugated by invading Aryans.",
+      "reference_doc": "speech6.txt",
+      "retrieved_top_k": [
+        {
+          "chunk_id": "speech2.txt:1",
+          "doc_id": "speech2.txt",
+          "text": "He taught that every man\nhas the power to shape his own destiny. He made man the master of his own fate.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech2.txt:1",
+          "doc_id": "speech2.txt",
+          "text": "He taught that every man\nhas the power to shape his own destiny. He made man the master of his own fate.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech6.txt:0",
+          "doc_id": "speech6.txt",
+          "text": "The untouchables are not a caste. They are a class. They are the broken men of Indian society. They were the original inhabitants\nof India who were defeated and subjugated by the invading Aryans. The untouchables were forced to live outside the village. They were denied the right to education. They were denied the right to property. They were condemned to do menial work. The solution to the problem of untouchability lies in the annihilation of caste. The untouchables must fight for their rights. They\nmust organize themselves. They must educate their children.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech6.txt:0",
+          "doc_id": "speech6.txt",
+          "text": "The untouchables are not a caste. They are a class. They are the broken men of Indian society. They were the original inhabitants\nof India who were defeated and subjugated by the invading Aryans. The untouchables were forced to live outside the village. They were denied the right to education. They were denied the right to property. They were condemned to do menial work. The solution to the problem of untouchability lies in the annihilation of caste. The untouchables must fight for their rights. They\nmust organize themselves. They must educate their children.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech2.txt:0",
+          "doc_id": "speech2.txt",
+          "text": "The Buddha's Dhamma is the only religion which the world can have if the world is to become a society of free and equal men. The Dhamma is social. It is a code of moral conduct for society. The center of Dhamma is man and the relationship between man\nand man. What is Dhamma? The Dhamma is to avoid evil, to do good, and to purify the mind. This is the teaching of all Buddhas. The Buddha was against ritualism. He condemned the performance of sacrifices. He rejected the authority of the Vedas. He\ndenied the efficacy of prayers. He discarded the usefulness of gods. He emphasized the law of Karma.",
+          "score": null
+        }
+      ],
+      "retrieval_hit": 1,
+      "reciprocal_rank": 0.3333333333333333,
+      "precision_at_k": 0.4,
+      "generated_answer": " Ambedkar refers to 'the untouchables' as 'broken men' because they were subjugated by the invading Aryans in Indian society, forced to live outside villages, denied basic rights like education and property, and condemned to do menial work.",
+      "metrics": {
+        "rouge_l": 0.36000000000000004,
+        "bleu": 0.0356795945722473,
+        "cosine_similarity": 0.6203982888898489,
+        "faithfulness_proxy": 0.1951219512195122
+      }
+    },
+    {
+      "id": 7,
+      "question": "Compare Ambedkar's views on education in Documents 4 and 6",
+      "reference": "In Document 4, education is the key to liberation from personal experience. In Document 6, education is essential for political empowerment and organization.",
+      "reference_doc": "speech4.txt",
+      "retrieved_top_k": [
+        {
+          "chunk_id": "speech4.txt:1",
+          "doc_id": "speech4.txt",
+          "text": "I studied under street lights when I had no\nmoney for kerosene. But I was determined to get educated. Education gave me the strength to fight against injustice.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech4.txt:1",
+          "doc_id": "speech4.txt",
+          "text": "I studied under street lights when I had no\nmoney for kerosene. But I was determined to get educated. Education gave me the strength to fight against injustice.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech6.txt:0",
+          "doc_id": "speech6.txt",
+          "text": "The untouchables are not a caste. They are a class. They are the broken men of Indian society. They were the original inhabitants\nof India who were defeated and subjugated by the invading Aryans. The untouchables were forced to live outside the village. They were denied the right to education. They were denied the right to property. They were condemned to do menial work. The solution to the problem of untouchability lies in the annihilation of caste. The untouchables must fight for their rights. They\nmust organize themselves. They must educate their children.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech6.txt:0",
+          "doc_id": "speech6.txt",
+          "text": "The untouchables are not a caste. They are a class. They are the broken men of Indian society. They were the original inhabitants\nof India who were defeated and subjugated by the invading Aryans. The untouchables were forced to live outside the village. They were denied the right to education. They were denied the right to property. They were condemned to do menial work. The solution to the problem of untouchability lies in the annihilation of caste. The untouchables must fight for their rights. They\nmust organize themselves. They must educate their children.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech2.txt:1",
+          "doc_id": "speech2.txt",
+          "text": "He taught that every man\nhas the power to shape his own destiny. He made man the master of his own fate.",
+          "score": null
+        }
+      ],
+      "retrieval_hit": 1,
+      "reciprocal_rank": 1.0,
+      "precision_at_k": 0.4,
+      "generated_answer": " Both Ambedkar's perspectives on education in documents 4 and 6 share a common theme of its importance in empowering individuals, particularly the marginalized, to fight against injustice. In document 4, it's stated that education provided him the strength to combat injustice, and he advocates for untouchables to educate their children as a solution to the problem of untouchability. Similarly, in document 6, it is suggested that every man has the power to shape his own destiny through education, implying its empowering role. However, in document 4, Ambedkar also links education with fighting against caste discrimination and securing rights for the untouchables, which isn't explicitly mentioned in document 6.",
+      "metrics": {
+        "rouge_l": 0.16417910447761194,
+        "bleu": 0.04824401859778907,
+        "cosine_similarity": 0.6269944446931084,
+        "faithfulness_proxy": 0.12195121951219512
+      }
+    },
+    {
+      "id": 8,
+      "question": "What is Ambedkar's concept of ideal society across Documents 1 and 3?",
+      "reference": "Based on liberty, equality, and fraternity, with both political and social democracy.",
+      "reference_doc": "speech1.txt",
+      "retrieved_top_k": [
+        {
+          "chunk_id": "speech1.txt:1",
+          "doc_id": "speech1.txt",
+          "text": "The work of social reform is like the work of a gardener who is constantly pruning the leaves and\nbranches of a tree without ever attacking the roots. The real enemy is the belief in the shastras. What is your ideal society? My ideal society would be based on liberty, equality, and fraternity. I do not want to be the slave of\ntradition. I do not want to be the slave of others. I want to be free. I want to be equal. I want to be fraternal. This is my ideal. And\nthis ideal can be realized only through the abolition of caste.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech1.txt:1",
+          "doc_id": "speech1.txt",
+          "text": "The work of social reform is like the work of a gardener who is constantly pruning the leaves and\nbranches of a tree without ever attacking the roots. The real enemy is the belief in the shastras. What is your ideal society? My ideal society would be based on liberty, equality, and fraternity. I do not want to be the slave of\ntradition. I do not want to be the slave of others. I want to be free. I want to be equal. I want to be fraternal. This is my ideal. And\nthis ideal can be realized only through the abolition of caste.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech2.txt:0",
+          "doc_id": "speech2.txt",
+          "text": "The Buddha's Dhamma is the only religion which the world can have if the world is to become a society of free and equal men. The Dhamma is social. It is a code of moral conduct for society. The center of Dhamma is man and the relationship between man\nand man. What is Dhamma? The Dhamma is to avoid evil, to do good, and to purify the mind. This is the teaching of all Buddhas. The Buddha was against ritualism. He condemned the performance of sacrifices. He rejected the authority of the Vedas. He\ndenied the efficacy of prayers. He discarded the usefulness of gods. He emphasized the law of Karma.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech2.txt:0",
+          "doc_id": "speech2.txt",
+          "text": "The Buddha's Dhamma is the only religion which the world can have if the world is to become a society of free and equal men. The Dhamma is social. It is a code of moral conduct for society. The center of Dhamma is man and the relationship between man\nand man. What is Dhamma? The Dhamma is to avoid evil, to do good, and to purify the mind. This is the teaching of all Buddhas. The Buddha was against ritualism. He condemned the performance of sacrifices. He rejected the authority of the Vedas. He\ndenied the efficacy of prayers. He discarded the usefulness of gods. He emphasized the law of Karma.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech6.txt:0",
+          "doc_id": "speech6.txt",
+          "text": "The untouchables are not a caste. They are a class. They are the broken men of Indian society. They were the original inhabitants\nof India who were defeated and subjugated by the invading Aryans. The untouchables were forced to live outside the village. They were denied the right to education. They were denied the right to property. They were condemned to do menial work. The solution to the problem of untouchability lies in the annihilation of caste. The untouchables must fight for their rights. They\nmust organize themselves. They must educate their children.",
+          "score": null
+        }
+      ],
+      "retrieval_hit": 1,
+      "reciprocal_rank": 1.0,
+      "precision_at_k": 0.4,
+      "generated_answer": " Ambedkar's concept of an ideal society, as depicted in the given contexts, is one based on liberty, equality, and fraternity. He advocates for the abolition of caste to achieve this ideal society, emphasizing that the untouchables are a class and not a caste. His ideal society would be informed by Buddhism's teachings, particularly the emphasis on avoiding evil, doing good, and purifying the mind, as well as rejecting rituals, sacrifices, prayers, gods, and the authority of the Vedas.",
+      "metrics": {
+        "rouge_l": 0.15217391304347824,
+        "bleu": 0.07336713917695198,
+        "cosine_similarity": 0.4046356975277354,
+        "faithfulness_proxy": 0.1276595744680851
+      }
+    },
+    {
+      "id": 9,
+      "question": "How does Ambedkar relate political power to social change in Documents 3 and 6?",
+      "reference": "In Document 3, constitutional rights protect minorities. In Document 6, political power is essential for untouchables' emancipation.",
+      "reference_doc": "speech3.txt",
+      "retrieved_top_k": [
+        {
+          "chunk_id": "speech1.txt:1",
+          "doc_id": "speech1.txt",
+          "text": "The work of social reform is like the work of a gardener who is constantly pruning the leaves and\nbranches of a tree without ever attacking the roots. The real enemy is the belief in the shastras. What is your ideal society? My ideal society would be based on liberty, equality, and fraternity. I do not want to be the slave of\ntradition. I do not want to be the slave of others. I want to be free. I want to be equal. I want to be fraternal. This is my ideal. And\nthis ideal can be realized only through the abolition of caste.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech1.txt:1",
+          "doc_id": "speech1.txt",
+          "text": "The work of social reform is like the work of a gardener who is constantly pruning the leaves and\nbranches of a tree without ever attacking the roots. The real enemy is the belief in the shastras. What is your ideal society? My ideal society would be based on liberty, equality, and fraternity. I do not want to be the slave of\ntradition. I do not want to be the slave of others. I want to be free. I want to be equal. I want to be fraternal. This is my ideal. And\nthis ideal can be realized only through the abolition of caste.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech3.txt:1",
+          "doc_id": "speech3.txt",
+          "text": "The Constitution\nmust provide for economic democracy as well as political democracy. Political democracy cannot last unless there lies at the base\nof it social democracy. What does social democracy mean? It means a way of life which recognizes liberty, equality, and fraternity\nas the principles of life.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech3.txt:1",
+          "doc_id": "speech3.txt",
+          "text": "The Constitution\nmust provide for economic democracy as well as political democracy. Political democracy cannot last unless there lies at the base\nof it social democracy. What does social democracy mean? It means a way of life which recognizes liberty, equality, and fraternity\nas the principles of life.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech6.txt:1",
+          "doc_id": "speech6.txt",
+          "text": "They must enter the government services. They must use political\npower to protect their interests. The emancipation of the untouchables is impossible without political power.",
+          "score": null
+        }
+      ],
+      "retrieval_hit": 1,
+      "reciprocal_rank": 0.3333333333333333,
+      "precision_at_k": 0.4,
+      "generated_answer": " In Documents 3 and 6, Ambedkar relates political power to social change by suggesting that political democracy cannot last without social democracy, which he defines as a way of life recognizing liberty, equality, and fraternity as the principles of life. He also emphasizes that emancipation of the untouchables is impossible without political power, implying that they must use political power to protect their interests and achieve social change.",
+      "metrics": {
+        "rouge_l": 0.16470588235294117,
+        "bleu": 0.009585968071092993,
+        "cosine_similarity": 0.5528811504295567,
+        "faithfulness_proxy": 0.25675675675675674
+      }
+    },
+    {
+      "id": 10,
+      "question": "What was Ambedkar's favorite food?",
+      "reference": "This information is not available in the provided documents.",
+      "reference_doc": null,
+      "retrieved_top_k": [
+        {
+          "chunk_id": "speech2.txt:1",
+          "doc_id": "speech2.txt",
+          "text": "He taught that every man\nhas the power to shape his own destiny. He made man the master of his own fate.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech2.txt:1",
+          "doc_id": "speech2.txt",
+          "text": "He taught that every man\nhas the power to shape his own destiny. He made man the master of his own fate.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech2.txt:0",
+          "doc_id": "speech2.txt",
+          "text": "The Buddha's Dhamma is the only religion which the world can have if the world is to become a society of free and equal men. The Dhamma is social. It is a code of moral conduct for society. The center of Dhamma is man and the relationship between man\nand man. What is Dhamma? The Dhamma is to avoid evil, to do good, and to purify the mind. This is the teaching of all Buddhas. The Buddha was against ritualism. He condemned the performance of sacrifices. He rejected the authority of the Vedas. He\ndenied the efficacy of prayers. He discarded the usefulness of gods. He emphasized the law of Karma.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech2.txt:0",
+          "doc_id": "speech2.txt",
+          "text": "The Buddha's Dhamma is the only religion which the world can have if the world is to become a society of free and equal men. The Dhamma is social. It is a code of moral conduct for society. The center of Dhamma is man and the relationship between man\nand man. What is Dhamma? The Dhamma is to avoid evil, to do good, and to purify the mind. This is the teaching of all Buddhas. The Buddha was against ritualism. He condemned the performance of sacrifices. He rejected the authority of the Vedas. He\ndenied the efficacy of prayers. He discarded the usefulness of gods. He emphasized the law of Karma.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech6.txt:0",
+          "doc_id": "speech6.txt",
+          "text": "The untouchables are not a caste. They are a class. They are the broken men of Indian society. They were the original inhabitants\nof India who were defeated and subjugated by the invading Aryans. The untouchables were forced to live outside the village. They were denied the right to education. They were denied the right to property. They were condemned to do menial work. The solution to the problem of untouchability lies in the annihilation of caste. The untouchables must fight for their rights. They\nmust organize themselves. They must educate their children.",
+          "score": null
+        }
+      ],
+      "retrieval_hit": 0,
+      "reciprocal_rank": 0.0,
+      "precision_at_k": 0.0,
+      "generated_answer": " I don't know. The provided text does not mention anything about Ambedkar's favorite food.",
+      "metrics": {
+        "rouge_l": 0.16,
+        "bleu": 0.027166383723579154,
+        "cosine_similarity": 0.19257446430065112,
+        "faithfulness_proxy": 0.0
+      }
+    },
+    {
+      "id": 11,
+      "question": "When did Ambedkar visit the United States?",
+      "reference": "This information is not available in the provided documents.",
+      "reference_doc": null,
+      "retrieved_top_k": [
+        {
+          "chunk_id": "speech5.txt:1",
+          "doc_id": "speech5.txt",
+          "text": "It was created by the British. Before\nthe British, India was never united. The partition of India is the only solution to the Hindu-Muslim problem.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech5.txt:1",
+          "doc_id": "speech5.txt",
+          "text": "It was created by the British. Before\nthe British, India was never united. The partition of India is the only solution to the Hindu-Muslim problem.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech5.txt:0",
+          "doc_id": "speech5.txt",
+          "text": "The Hindu-Muslim problem is fundamentally a problem of nationalities. The Hindus and Muslims are not two communities but\ntwo nations. They have different religions, different cultures, different languages, and different historical backgrounds. The\nMuslims have a consciousness of being a separate nation. They want to have their own homeland, their own national state. The creation of Pakistan is inevitable. The Muslims cannot live under Hindu domination. They must have a separate state where\nthey can develop according to their own culture and civilization. The unity of India is artificial.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech5.txt:0",
+          "doc_id": "speech5.txt",
+          "text": "The Hindu-Muslim problem is fundamentally a problem of nationalities. The Hindus and Muslims are not two communities but\ntwo nations. They have different religions, different cultures, different languages, and different historical backgrounds. The\nMuslims have a consciousness of being a separate nation. They want to have their own homeland, their own national state. The creation of Pakistan is inevitable. The Muslims cannot live under Hindu domination. They must have a separate state where\nthey can develop according to their own culture and civilization. The unity of India is artificial.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech6.txt:1",
+          "doc_id": "speech6.txt",
+          "text": "They must enter the government services. They must use political\npower to protect their interests. The emancipation of the untouchables is impossible without political power.",
+          "score": null
+        }
+      ],
+      "retrieval_hit": 0,
+      "reciprocal_rank": 0.0,
+      "precision_at_k": 0.0,
+      "generated_answer": " I don't know. The text does not provide information about Ambedkar visiting the United States.",
+      "metrics": {
+        "rouge_l": 0.16,
+        "bleu": 0.015276780223747026,
+        "cosine_similarity": 0.2928748827349332,
+        "faithfulness_proxy": 0.0
+      }
+    },
+    {
+      "id": 12,
+      "question": "What is the Dhamma according to Document 2?",
+      "reference": "To avoid evil, to do good, and to purify the mind.",
+      "reference_doc": "speech2.txt",
+      "retrieved_top_k": [
+        {
+          "chunk_id": "speech2.txt:0",
+          "doc_id": "speech2.txt",
+          "text": "The Buddha's Dhamma is the only religion which the world can have if the world is to become a society of free and equal men. The Dhamma is social. It is a code of moral conduct for society. The center of Dhamma is man and the relationship between man\nand man. What is Dhamma? The Dhamma is to avoid evil, to do good, and to purify the mind. This is the teaching of all Buddhas. The Buddha was against ritualism. He condemned the performance of sacrifices. He rejected the authority of the Vedas. He\ndenied the efficacy of prayers. He discarded the usefulness of gods. He emphasized the law of Karma.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech2.txt:0",
+          "doc_id": "speech2.txt",
+          "text": "The Buddha's Dhamma is the only religion which the world can have if the world is to become a society of free and equal men. The Dhamma is social. It is a code of moral conduct for society. The center of Dhamma is man and the relationship between man\nand man. What is Dhamma? The Dhamma is to avoid evil, to do good, and to purify the mind. This is the teaching of all Buddhas. The Buddha was against ritualism. He condemned the performance of sacrifices. He rejected the authority of the Vedas. He\ndenied the efficacy of prayers. He discarded the usefulness of gods. He emphasized the law of Karma.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech6.txt:0",
+          "doc_id": "speech6.txt",
+          "text": "The untouchables are not a caste. They are a class. They are the broken men of Indian society. They were the original inhabitants\nof India who were defeated and subjugated by the invading Aryans. The untouchables were forced to live outside the village. They were denied the right to education. They were denied the right to property. They were condemned to do menial work. The solution to the problem of untouchability lies in the annihilation of caste. The untouchables must fight for their rights. They\nmust organize themselves. They must educate their children.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech6.txt:0",
+          "doc_id": "speech6.txt",
+          "text": "The untouchables are not a caste. They are a class. They are the broken men of Indian society. They were the original inhabitants\nof India who were defeated and subjugated by the invading Aryans. The untouchables were forced to live outside the village. They were denied the right to education. They were denied the right to property. They were condemned to do menial work. The solution to the problem of untouchability lies in the annihilation of caste. The untouchables must fight for their rights. They\nmust organize themselves. They must educate their children.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech2.txt:1",
+          "doc_id": "speech2.txt",
+          "text": "He taught that every man\nhas the power to shape his own destiny. He made man the master of his own fate.",
+          "score": null
+        }
+      ],
+      "retrieval_hit": 1,
+      "reciprocal_rank": 1.0,
+      "precision_at_k": 0.6,
+      "generated_answer": " The Dhamma, according to Document 2, is a social code of moral conduct for society. It emphasizes avoiding evil, doing good, and purifying the mind. The Buddha condemned ritualism, sacrifices, the authority of the Vedas, prayers, and the usefulness of gods. He also highlighted the law of Karma.",
+      "metrics": {
+        "rouge_l": 0.30508474576271183,
+        "bleu": 0.029613115434220048,
+        "cosine_similarity": 0.45412222772202804,
+        "faithfulness_proxy": 0.20689655172413793
+      }
+    },
+    {
+      "id": 13,
+      "question": "What analogy does Ambedkar use for social reform in Document 1?",
+      "reference": "Like a gardener pruning leaves and branches without attacking the roots.",
+      "reference_doc": "speech1.txt",
+      "retrieved_top_k": [
+        {
+          "chunk_id": "speech1.txt:1",
+          "doc_id": "speech1.txt",
+          "text": "The work of social reform is like the work of a gardener who is constantly pruning the leaves and\nbranches of a tree without ever attacking the roots. The real enemy is the belief in the shastras. What is your ideal society? My ideal society would be based on liberty, equality, and fraternity. I do not want to be the slave of\ntradition. I do not want to be the slave of others. I want to be free. I want to be equal. I want to be fraternal. This is my ideal. And\nthis ideal can be realized only through the abolition of caste.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech1.txt:1",
+          "doc_id": "speech1.txt",
+          "text": "The work of social reform is like the work of a gardener who is constantly pruning the leaves and\nbranches of a tree without ever attacking the roots. The real enemy is the belief in the shastras. What is your ideal society? My ideal society would be based on liberty, equality, and fraternity. I do not want to be the slave of\ntradition. I do not want to be the slave of others. I want to be free. I want to be equal. I want to be fraternal. This is my ideal. And\nthis ideal can be realized only through the abolition of caste.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech6.txt:0",
+          "doc_id": "speech6.txt",
+          "text": "The untouchables are not a caste. They are a class. They are the broken men of Indian society. They were the original inhabitants\nof India who were defeated and subjugated by the invading Aryans. The untouchables were forced to live outside the village. They were denied the right to education. They were denied the right to property. They were condemned to do menial work. The solution to the problem of untouchability lies in the annihilation of caste. The untouchables must fight for their rights. They\nmust organize themselves. They must educate their children.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech6.txt:0",
+          "doc_id": "speech6.txt",
+          "text": "The untouchables are not a caste. They are a class. They are the broken men of Indian society. They were the original inhabitants\nof India who were defeated and subjugated by the invading Aryans. The untouchables were forced to live outside the village. They were denied the right to education. They were denied the right to property. They were condemned to do menial work. The solution to the problem of untouchability lies in the annihilation of caste. The untouchables must fight for their rights. They\nmust organize themselves. They must educate their children.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech6.txt:1",
+          "doc_id": "speech6.txt",
+          "text": "They must enter the government services. They must use political\npower to protect their interests. The emancipation of the untouchables is impossible without political power.",
+          "score": null
+        }
+      ],
+      "retrieval_hit": 1,
+      "reciprocal_rank": 1.0,
+      "precision_at_k": 0.4,
+      "generated_answer": " The analogy used by Ambedkar for social reform in Document 1 is that of a gardener pruning leaves and branches without attacking the roots, while the real enemy is the belief in the shastras (ancient religious texts).",
+      "metrics": {
+        "rouge_l": 0.4166666666666667,
+        "bleu": 0.2185409328155925,
+        "cosine_similarity": 0.5024625375028497,
+        "faithfulness_proxy": 0.23076923076923078
+      }
+    },
+    {
+      "id": 14,
+      "question": "What fundamental rights does Ambedkar mention in Document 3?",
+      "reference": "Right to equality, right to freedom, right against exploitation, and right to constitutional remedies.",
+      "reference_doc": "speech3.txt",
+      "retrieved_top_k": [
+        {
+          "chunk_id": "speech3.txt:0",
+          "doc_id": "speech3.txt",
+          "text": "The constitutional remedies for the protection of minorities are of two kinds. First, fundamental rights which are justiciable. Second, directive principles which are not justiciable. The fundamental rights must include the right to equality, the right to\nfreedom, the right against exploitation, and the right to constitutional remedies. These rights are necessary to protect the\nminorities against the tyranny of the majority. The Constitution is not a mere lawyers' document. It is a vehicle of life, and its spirit is always the spirit of age.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech3.txt:0",
+          "doc_id": "speech3.txt",
+          "text": "The constitutional remedies for the protection of minorities are of two kinds. First, fundamental rights which are justiciable. Second, directive principles which are not justiciable. The fundamental rights must include the right to equality, the right to\nfreedom, the right against exploitation, and the right to constitutional remedies. These rights are necessary to protect the\nminorities against the tyranny of the majority. The Constitution is not a mere lawyers' document. It is a vehicle of life, and its spirit is always the spirit of age.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech6.txt:0",
+          "doc_id": "speech6.txt",
+          "text": "The untouchables are not a caste. They are a class. They are the broken men of Indian society. They were the original inhabitants\nof India who were defeated and subjugated by the invading Aryans. The untouchables were forced to live outside the village. They were denied the right to education. They were denied the right to property. They were condemned to do menial work. The solution to the problem of untouchability lies in the annihilation of caste. The untouchables must fight for their rights. They\nmust organize themselves. They must educate their children.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech6.txt:0",
+          "doc_id": "speech6.txt",
+          "text": "The untouchables are not a caste. They are a class. They are the broken men of Indian society. They were the original inhabitants\nof India who were defeated and subjugated by the invading Aryans. The untouchables were forced to live outside the village. They were denied the right to education. They were denied the right to property. They were condemned to do menial work. The solution to the problem of untouchability lies in the annihilation of caste. The untouchables must fight for their rights. They\nmust organize themselves. They must educate their children.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech6.txt:1",
+          "doc_id": "speech6.txt",
+          "text": "They must enter the government services. They must use political\npower to protect their interests. The emancipation of the untouchables is impossible without political power.",
+          "score": null
+        }
+      ],
+      "retrieval_hit": 1,
+      "reciprocal_rank": 1.0,
+      "precision_at_k": 0.4,
+      "generated_answer": " In Document 3, Ambedkar mentions the following fundamental rights: the right to equality, the right to freedom, the right against exploitation, and the right to constitutional remedies.",
+      "metrics": {
+        "rouge_l": 0.6829268292682926,
+        "bleu": 0.3522501859997971,
+        "cosine_similarity": 0.7311162955714543,
+        "faithfulness_proxy": 0.3870967741935484
+      }
+    },
+    {
+      "id": 15,
+      "question": "How did Ambedkar struggle for education according to Document 4?",
+      "reference": "Went to school sitting outside classroom, studied under street lights, determined to get educated against all odds.",
+      "reference_doc": "speech4.txt",
+      "retrieved_top_k": [
+        {
+          "chunk_id": "speech2.txt:1",
+          "doc_id": "speech2.txt",
+          "text": "He taught that every man\nhas the power to shape his own destiny. He made man the master of his own fate.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech2.txt:1",
+          "doc_id": "speech2.txt",
+          "text": "He taught that every man\nhas the power to shape his own destiny. He made man the master of his own fate.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech4.txt:1",
+          "doc_id": "speech4.txt",
+          "text": "I studied under street lights when I had no\nmoney for kerosene. But I was determined to get educated. Education gave me the strength to fight against injustice.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech4.txt:1",
+          "doc_id": "speech4.txt",
+          "text": "I studied under street lights when I had no\nmoney for kerosene. But I was determined to get educated. Education gave me the strength to fight against injustice.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech6.txt:0",
+          "doc_id": "speech6.txt",
+          "text": "The untouchables are not a caste. They are a class. They are the broken men of Indian society. They were the original inhabitants\nof India who were defeated and subjugated by the invading Aryans. The untouchables were forced to live outside the village. They were denied the right to education. They were denied the right to property. They were condemned to do menial work. The solution to the problem of untouchability lies in the annihilation of caste. The untouchables must fight for their rights. They\nmust organize themselves. They must educate their children.",
+          "score": null
+        }
+      ],
+      "retrieval_hit": 1,
+      "reciprocal_rank": 0.3333333333333333,
+      "precision_at_k": 0.4,
+      "generated_answer": " According to the context provided in Document 4, Bhimrao Ambedkar, through personal example, demonstrated his struggle for education. He studied under street lights when he had no money for kerosene, showing determination and resilience in pursuing education despite financial hardships. Furthermore, he emphasized that educating children of the untouchable class was essential for them to fight against injustice and organize themselves towards achieving their rights.",
+      "metrics": {
+        "rouge_l": 0.1951219512195122,
+        "bleu": 0.03893004235981512,
+        "cosine_similarity": 0.4332270803824174,
+        "faithfulness_proxy": 0.08450704225352113
+      }
+    },
+    {
+      "id": 16,
+      "question": "What does Ambedkar say about the unity of India in Document 5?",
+      "reference": "The unity of India is artificial and was created by the British. Before British, India was never united.",
+      "reference_doc": "speech5.txt",
+      "retrieved_top_k": [
+        {
+          "chunk_id": "speech5.txt:1",
+          "doc_id": "speech5.txt",
+          "text": "It was created by the British. Before\nthe British, India was never united. The partition of India is the only solution to the Hindu-Muslim problem.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech5.txt:1",
+          "doc_id": "speech5.txt",
+          "text": "It was created by the British. Before\nthe British, India was never united. The partition of India is the only solution to the Hindu-Muslim problem.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech5.txt:0",
+          "doc_id": "speech5.txt",
+          "text": "The Hindu-Muslim problem is fundamentally a problem of nationalities. The Hindus and Muslims are not two communities but\ntwo nations. They have different religions, different cultures, different languages, and different historical backgrounds. The\nMuslims have a consciousness of being a separate nation. They want to have their own homeland, their own national state. The creation of Pakistan is inevitable. The Muslims cannot live under Hindu domination. They must have a separate state where\nthey can develop according to their own culture and civilization. The unity of India is artificial.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech5.txt:0",
+          "doc_id": "speech5.txt",
+          "text": "The Hindu-Muslim problem is fundamentally a problem of nationalities. The Hindus and Muslims are not two communities but\ntwo nations. They have different religions, different cultures, different languages, and different historical backgrounds. The\nMuslims have a consciousness of being a separate nation. They want to have their own homeland, their own national state. The creation of Pakistan is inevitable. The Muslims cannot live under Hindu domination. They must have a separate state where\nthey can develop according to their own culture and civilization. The unity of India is artificial.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech3.txt:0",
+          "doc_id": "speech3.txt",
+          "text": "The constitutional remedies for the protection of minorities are of two kinds. First, fundamental rights which are justiciable. Second, directive principles which are not justiciable. The fundamental rights must include the right to equality, the right to\nfreedom, the right against exploitation, and the right to constitutional remedies. These rights are necessary to protect the\nminorities against the tyranny of the majority. The Constitution is not a mere lawyers' document. It is a vehicle of life, and its spirit is always the spirit of age.",
+          "score": null
+        }
+      ],
+      "retrieval_hit": 1,
+      "reciprocal_rank": 1.0,
+      "precision_at_k": 0.8,
+      "generated_answer": " Ambedkar suggests that the unity of India is artificial, as per the given context from Document 5.",
+      "metrics": {
+        "rouge_l": 0.39999999999999997,
+        "bleu": 0.24844741292573155,
+        "cosine_similarity": 0.6414185853976584,
+        "faithfulness_proxy": 0.23529411764705882
+      }
+    },
+    {
+      "id": 17,
+      "question": "What solution does Ambedkar propose for untouchables in Document 6?",
+      "reference": "Annihilation of caste, organization, education, entering government services, and using political power.",
+      "reference_doc": "speech6.txt",
+      "retrieved_top_k": [
+        {
+          "chunk_id": "speech6.txt:0",
+          "doc_id": "speech6.txt",
+          "text": "The untouchables are not a caste. They are a class. They are the broken men of Indian society. They were the original inhabitants\nof India who were defeated and subjugated by the invading Aryans. The untouchables were forced to live outside the village. They were denied the right to education. They were denied the right to property. They were condemned to do menial work. The solution to the problem of untouchability lies in the annihilation of caste. The untouchables must fight for their rights. They\nmust organize themselves. They must educate their children.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech6.txt:0",
+          "doc_id": "speech6.txt",
+          "text": "The untouchables are not a caste. They are a class. They are the broken men of Indian society. They were the original inhabitants\nof India who were defeated and subjugated by the invading Aryans. The untouchables were forced to live outside the village. They were denied the right to education. They were denied the right to property. They were condemned to do menial work. The solution to the problem of untouchability lies in the annihilation of caste. The untouchables must fight for their rights. They\nmust organize themselves. They must educate their children.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech6.txt:1",
+          "doc_id": "speech6.txt",
+          "text": "They must enter the government services. They must use political\npower to protect their interests. The emancipation of the untouchables is impossible without political power.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech6.txt:1",
+          "doc_id": "speech6.txt",
+          "text": "They must enter the government services. They must use political\npower to protect their interests. The emancipation of the untouchables is impossible without political power.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech4.txt:0",
+          "doc_id": "speech4.txt",
+          "text": "I was born in the untouchable community. I have faced the stigma of untouchability from my childhood. I know what it means to\nbe an untouchable. I know the humiliation, the insults, the injustices. I remember how we were not allowed to drink water from\nthe public well. I remember how we were not allowed to enter the temple. I remember how we were forced to live outside the\nvillage. Education is the key to liberation. Without education, the untouchables can never achieve their rightful place in society. I\nstruggled for education against all odds. I went to school sitting outside the classroom.",
+          "score": null
+        }
+      ],
+      "retrieval_hit": 1,
+      "reciprocal_rank": 1.0,
+      "precision_at_k": 0.8,
+      "generated_answer": " Ambedkar proposes several solutions for the untouchables:\n1. The annihilation of caste: He suggests that the problem of untouchability can be solved by the elimination of the caste system as a whole.\n2. Fighting for their rights: He urges the untouchables to fight for their rights and organize themselves.\n3. Education: He emphasizes the importance of education as a key to liberation, suggesting that without education, the untouchables can never achieve their rightful place in society.\n4. Political power: He proposes that the emancipation of the untouchables is impossible without political power, and they must enter government services and use political power to protect their interests.",
+      "metrics": {
+        "rouge_l": 0.2033898305084746,
+        "bleu": 0.014345567259702544,
+        "cosine_similarity": 0.5017008477285847,
+        "faithfulness_proxy": 0.25
+      }
+    },
+    {
+      "id": 18,
+      "question": "Compare the concept of 'enemy' in Documents 1 and 6",
+      "reference": "In Document 1, the enemy is belief in shastras. In Document 6, the enemy is the caste system and social oppression.",
+      "reference_doc": "speech1.txt",
+      "retrieved_top_k": [
+        {
+          "chunk_id": "speech2.txt:1",
+          "doc_id": "speech2.txt",
+          "text": "He taught that every man\nhas the power to shape his own destiny. He made man the master of his own fate.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech2.txt:1",
+          "doc_id": "speech2.txt",
+          "text": "He taught that every man\nhas the power to shape his own destiny. He made man the master of his own fate.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech3.txt:0",
+          "doc_id": "speech3.txt",
+          "text": "The constitutional remedies for the protection of minorities are of two kinds. First, fundamental rights which are justiciable. Second, directive principles which are not justiciable. The fundamental rights must include the right to equality, the right to\nfreedom, the right against exploitation, and the right to constitutional remedies. These rights are necessary to protect the\nminorities against the tyranny of the majority. The Constitution is not a mere lawyers' document. It is a vehicle of life, and its spirit is always the spirit of age.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech3.txt:0",
+          "doc_id": "speech3.txt",
+          "text": "The constitutional remedies for the protection of minorities are of two kinds. First, fundamental rights which are justiciable. Second, directive principles which are not justiciable. The fundamental rights must include the right to equality, the right to\nfreedom, the right against exploitation, and the right to constitutional remedies. These rights are necessary to protect the\nminorities against the tyranny of the majority. The Constitution is not a mere lawyers' document. It is a vehicle of life, and its spirit is always the spirit of age.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech1.txt:1",
+          "doc_id": "speech1.txt",
+          "text": "The work of social reform is like the work of a gardener who is constantly pruning the leaves and\nbranches of a tree without ever attacking the roots. The real enemy is the belief in the shastras. What is your ideal society? My ideal society would be based on liberty, equality, and fraternity. I do not want to be the slave of\ntradition. I do not want to be the slave of others. I want to be free. I want to be equal. I want to be fraternal. This is my ideal. And\nthis ideal can be realized only through the abolition of caste.",
+          "score": null
+        }
+      ],
+      "retrieval_hit": 1,
+      "reciprocal_rank": 0.2,
+      "precision_at_k": 0.2,
+      "generated_answer": " In Document 1, the enemy seems to be any external force that prevents individuals from shaping their own destiny or mastering their own fate.\n\nIn Document 6, the 'enemy' is referred to as the belief in the shastras (religious texts or scriptures). The author suggests that adherence to these texts impedes societal progress and the realization of an ideal society based on liberty, equality, and fraternity. This implies a contrast between traditional beliefs and the desire for modern values, similar to Document 1's opposition between individual empowerment and external control.",
+      "metrics": {
+        "rouge_l": 0.23214285714285715,
+        "bleu": 0.0986068733503401,
+        "cosine_similarity": 0.8016400257622256,
+        "faithfulness_proxy": 0.04950495049504951
+      }
+    },
+    {
+      "id": 19,
+      "question": "How does Ambedkar's view on religion differ between Documents 2 and 5?",
+      "reference": "In Document 2, he praises Buddha's Dhamma as social moral code. In Document 5, he sees religion as dividing Hindus and Muslims into separate nations.",
+      "reference_doc": "speech2.txt",
+      "retrieved_top_k": [
+        {
+          "chunk_id": "speech2.txt:0",
+          "doc_id": "speech2.txt",
+          "text": "The Buddha's Dhamma is the only religion which the world can have if the world is to become a society of free and equal men. The Dhamma is social. It is a code of moral conduct for society. The center of Dhamma is man and the relationship between man\nand man. What is Dhamma? The Dhamma is to avoid evil, to do good, and to purify the mind. This is the teaching of all Buddhas. The Buddha was against ritualism. He condemned the performance of sacrifices. He rejected the authority of the Vedas. He\ndenied the efficacy of prayers. He discarded the usefulness of gods. He emphasized the law of Karma.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech2.txt:0",
+          "doc_id": "speech2.txt",
+          "text": "The Buddha's Dhamma is the only religion which the world can have if the world is to become a society of free and equal men. The Dhamma is social. It is a code of moral conduct for society. The center of Dhamma is man and the relationship between man\nand man. What is Dhamma? The Dhamma is to avoid evil, to do good, and to purify the mind. This is the teaching of all Buddhas. The Buddha was against ritualism. He condemned the performance of sacrifices. He rejected the authority of the Vedas. He\ndenied the efficacy of prayers. He discarded the usefulness of gods. He emphasized the law of Karma.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech5.txt:0",
+          "doc_id": "speech5.txt",
+          "text": "The Hindu-Muslim problem is fundamentally a problem of nationalities. The Hindus and Muslims are not two communities but\ntwo nations. They have different religions, different cultures, different languages, and different historical backgrounds. The\nMuslims have a consciousness of being a separate nation. They want to have their own homeland, their own national state. The creation of Pakistan is inevitable. The Muslims cannot live under Hindu domination. They must have a separate state where\nthey can develop according to their own culture and civilization. The unity of India is artificial.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech5.txt:0",
+          "doc_id": "speech5.txt",
+          "text": "The Hindu-Muslim problem is fundamentally a problem of nationalities. The Hindus and Muslims are not two communities but\ntwo nations. They have different religions, different cultures, different languages, and different historical backgrounds. The\nMuslims have a consciousness of being a separate nation. They want to have their own homeland, their own national state. The creation of Pakistan is inevitable. The Muslims cannot live under Hindu domination. They must have a separate state where\nthey can develop according to their own culture and civilization. The unity of India is artificial.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech3.txt:0",
+          "doc_id": "speech3.txt",
+          "text": "The constitutional remedies for the protection of minorities are of two kinds. First, fundamental rights which are justiciable. Second, directive principles which are not justiciable. The fundamental rights must include the right to equality, the right to\nfreedom, the right against exploitation, and the right to constitutional remedies. These rights are necessary to protect the\nminorities against the tyranny of the majority. The Constitution is not a mere lawyers' document. It is a vehicle of life, and its spirit is always the spirit of age.",
+          "score": null
+        }
+      ],
+      "retrieval_hit": 1,
+      "reciprocal_rank": 1.0,
+      "precision_at_k": 0.4,
+      "generated_answer": " In Document 2, Ambedkar's view on religion is that the Buddha's Dhamma (teaching) is a social code of moral conduct for society, focusing on avoiding evil, doing good, and purifying the mind. He emphasizes that the Buddha was against ritualism, rejected the authority of the Vedas, denied the efficacy of prayers, and discarded the usefulness of gods.\n\nIn Document 5, there is no direct mention of religion. However, the context discusses the Hindu-Muslim problem as a problem of nationalities, suggesting a focus on political and cultural differences rather than religious ones.",
+      "metrics": {
+        "rouge_l": 0.25000000000000006,
+        "bleu": 0.07018612708965374,
+        "cosine_similarity": 0.7909759807532712,
+        "faithfulness_proxy": 0.18691588785046728
+      }
+    },
+    {
+      "id": 20,
+      "question": "What is the relationship between education and liberation in Ambedkar's philosophy?",
+      "reference": "Education is essential for both personal liberation from oppression and political empowerment for social change.",
+      "reference_doc": "speech4.txt",
+      "retrieved_top_k": [
+        {
+          "chunk_id": "speech4.txt:0",
+          "doc_id": "speech4.txt",
+          "text": "I was born in the untouchable community. I have faced the stigma of untouchability from my childhood. I know what it means to\nbe an untouchable. I know the humiliation, the insults, the injustices. I remember how we were not allowed to drink water from\nthe public well. I remember how we were not allowed to enter the temple. I remember how we were forced to live outside the\nvillage. Education is the key to liberation. Without education, the untouchables can never achieve their rightful place in society. I\nstruggled for education against all odds. I went to school sitting outside the classroom.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech4.txt:0",
+          "doc_id": "speech4.txt",
+          "text": "I was born in the untouchable community. I have faced the stigma of untouchability from my childhood. I know what it means to\nbe an untouchable. I know the humiliation, the insults, the injustices. I remember how we were not allowed to drink water from\nthe public well. I remember how we were not allowed to enter the temple. I remember how we were forced to live outside the\nvillage. Education is the key to liberation. Without education, the untouchables can never achieve their rightful place in society. I\nstruggled for education against all odds. I went to school sitting outside the classroom.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech6.txt:0",
+          "doc_id": "speech6.txt",
+          "text": "The untouchables are not a caste. They are a class. They are the broken men of Indian society. They were the original inhabitants\nof India who were defeated and subjugated by the invading Aryans. The untouchables were forced to live outside the village. They were denied the right to education. They were denied the right to property. They were condemned to do menial work. The solution to the problem of untouchability lies in the annihilation of caste. The untouchables must fight for their rights. They\nmust organize themselves. They must educate their children.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech6.txt:0",
+          "doc_id": "speech6.txt",
+          "text": "The untouchables are not a caste. They are a class. They are the broken men of Indian society. They were the original inhabitants\nof India who were defeated and subjugated by the invading Aryans. The untouchables were forced to live outside the village. They were denied the right to education. They were denied the right to property. They were condemned to do menial work. The solution to the problem of untouchability lies in the annihilation of caste. The untouchables must fight for their rights. They\nmust organize themselves. They must educate their children.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech4.txt:1",
+          "doc_id": "speech4.txt",
+          "text": "I studied under street lights when I had no\nmoney for kerosene. But I was determined to get educated. Education gave me the strength to fight against injustice.",
+          "score": null
+        }
+      ],
+      "retrieval_hit": 1,
+      "reciprocal_rank": 1.0,
+      "precision_at_k": 0.6,
+      "generated_answer": " In Ambedkar's philosophy, education is considered a key to liberation for the untouchables. By fighting against all odds for education, he believed that the untouchables could achieve their rightful place in society and challenge the oppressive caste system. Education provided him with the strength to combat injustice and fight for his rights.",
+      "metrics": {
+        "rouge_l": 0.17647058823529413,
+        "bleu": 0.009105653470927013,
+        "cosine_similarity": 0.605841816318588,
+        "faithfulness_proxy": 0.125
+      }
+    },
+    {
+      "id": 21,
+      "question": "What year was Ambedkar born?",
+      "reference": "This information is not available in the provided documents.",
+      "reference_doc": null,
+      "retrieved_top_k": [
+        {
+          "chunk_id": "speech5.txt:1",
+          "doc_id": "speech5.txt",
+          "text": "It was created by the British. Before\nthe British, India was never united. The partition of India is the only solution to the Hindu-Muslim problem.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech5.txt:1",
+          "doc_id": "speech5.txt",
+          "text": "It was created by the British. Before\nthe British, India was never united. The partition of India is the only solution to the Hindu-Muslim problem.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech5.txt:0",
+          "doc_id": "speech5.txt",
+          "text": "The Hindu-Muslim problem is fundamentally a problem of nationalities. The Hindus and Muslims are not two communities but\ntwo nations. They have different religions, different cultures, different languages, and different historical backgrounds. The\nMuslims have a consciousness of being a separate nation. They want to have their own homeland, their own national state. The creation of Pakistan is inevitable. The Muslims cannot live under Hindu domination. They must have a separate state where\nthey can develop according to their own culture and civilization. The unity of India is artificial.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech5.txt:0",
+          "doc_id": "speech5.txt",
+          "text": "The Hindu-Muslim problem is fundamentally a problem of nationalities. The Hindus and Muslims are not two communities but\ntwo nations. They have different religions, different cultures, different languages, and different historical backgrounds. The\nMuslims have a consciousness of being a separate nation. They want to have their own homeland, their own national state. The creation of Pakistan is inevitable. The Muslims cannot live under Hindu domination. They must have a separate state where\nthey can develop according to their own culture and civilization. The unity of India is artificial.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech6.txt:0",
+          "doc_id": "speech6.txt",
+          "text": "The untouchables are not a caste. They are a class. They are the broken men of Indian society. They were the original inhabitants\nof India who were defeated and subjugated by the invading Aryans. The untouchables were forced to live outside the village. They were denied the right to education. They were denied the right to property. They were condemned to do menial work. The solution to the problem of untouchability lies in the annihilation of caste. The untouchables must fight for their rights. They\nmust organize themselves. They must educate their children.",
+          "score": null
+        }
+      ],
+      "retrieval_hit": 0,
+      "reciprocal_rank": 0.0,
+      "precision_at_k": 0.0,
+      "generated_answer": " I don't know. The given context does not provide a date for Ambedkar's birth.",
+      "metrics": {
+        "rouge_l": 0.16,
+        "bleu": 0.014216645907653848,
+        "cosine_similarity": 0.30732057835401905,
+        "faithfulness_proxy": 0.0
+      }
+    },
+    {
+      "id": 22,
+      "question": "What specific restrictions did untouchables face according to Document 4?",
+      "reference": "Not allowed to drink water from public wells, not allowed to enter temples, forced to live outside villages.",
+      "reference_doc": "speech4.txt",
+      "retrieved_top_k": [
+        {
+          "chunk_id": "speech6.txt:0",
+          "doc_id": "speech6.txt",
+          "text": "The untouchables are not a caste. They are a class. They are the broken men of Indian society. They were the original inhabitants\nof India who were defeated and subjugated by the invading Aryans. The untouchables were forced to live outside the village. They were denied the right to education. They were denied the right to property. They were condemned to do menial work. The solution to the problem of untouchability lies in the annihilation of caste. The untouchables must fight for their rights. They\nmust organize themselves. They must educate their children.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech6.txt:0",
+          "doc_id": "speech6.txt",
+          "text": "The untouchables are not a caste. They are a class. They are the broken men of Indian society. They were the original inhabitants\nof India who were defeated and subjugated by the invading Aryans. The untouchables were forced to live outside the village. They were denied the right to education. They were denied the right to property. They were condemned to do menial work. The solution to the problem of untouchability lies in the annihilation of caste. The untouchables must fight for their rights. They\nmust organize themselves. They must educate their children.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech6.txt:1",
+          "doc_id": "speech6.txt",
+          "text": "They must enter the government services. They must use political\npower to protect their interests. The emancipation of the untouchables is impossible without political power.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech6.txt:1",
+          "doc_id": "speech6.txt",
+          "text": "They must enter the government services. They must use political\npower to protect their interests. The emancipation of the untouchables is impossible without political power.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech4.txt:0",
+          "doc_id": "speech4.txt",
+          "text": "I was born in the untouchable community. I have faced the stigma of untouchability from my childhood. I know what it means to\nbe an untouchable. I know the humiliation, the insults, the injustices. I remember how we were not allowed to drink water from\nthe public well. I remember how we were not allowed to enter the temple. I remember how we were forced to live outside the\nvillage. Education is the key to liberation. Without education, the untouchables can never achieve their rightful place in society. I\nstruggled for education against all odds. I went to school sitting outside the classroom.",
+          "score": null
+        }
+      ],
+      "retrieval_hit": 1,
+      "reciprocal_rank": 0.2,
+      "precision_at_k": 0.2,
+      "generated_answer": " Untouchables were denied the right to education, the right to property, forced to live outside the village, condemned to do menial work, and were not allowed to drink water from public wells or enter temples according to Document 4.",
+      "metrics": {
+        "rouge_l": 0.38596491228070173,
+        "bleu": 0.25422017032355826,
+        "cosine_similarity": 0.7405842497361654,
+        "faithfulness_proxy": 0.42857142857142855
+      }
+    },
+    {
+      "id": 23,
+      "question": "How does Ambedkar define social democracy in Document 3?",
+      "reference": "A way of life recognizing liberty, equality, and fraternity as principles of life.",
+      "reference_doc": "speech3.txt",
+      "retrieved_top_k": [
+        {
+          "chunk_id": "speech3.txt:1",
+          "doc_id": "speech3.txt",
+          "text": "The Constitution\nmust provide for economic democracy as well as political democracy. Political democracy cannot last unless there lies at the base\nof it social democracy. What does social democracy mean? It means a way of life which recognizes liberty, equality, and fraternity\nas the principles of life.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech3.txt:1",
+          "doc_id": "speech3.txt",
+          "text": "The Constitution\nmust provide for economic democracy as well as political democracy. Political democracy cannot last unless there lies at the base\nof it social democracy. What does social democracy mean? It means a way of life which recognizes liberty, equality, and fraternity\nas the principles of life.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech6.txt:1",
+          "doc_id": "speech6.txt",
+          "text": "They must enter the government services. They must use political\npower to protect their interests. The emancipation of the untouchables is impossible without political power.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech6.txt:1",
+          "doc_id": "speech6.txt",
+          "text": "They must enter the government services. They must use political\npower to protect their interests. The emancipation of the untouchables is impossible without political power.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech1.txt:1",
+          "doc_id": "speech1.txt",
+          "text": "The work of social reform is like the work of a gardener who is constantly pruning the leaves and\nbranches of a tree without ever attacking the roots. The real enemy is the belief in the shastras. What is your ideal society? My ideal society would be based on liberty, equality, and fraternity. I do not want to be the slave of\ntradition. I do not want to be the slave of others. I want to be free. I want to be equal. I want to be fraternal. This is my ideal. And\nthis ideal can be realized only through the abolition of caste.",
+          "score": null
+        }
+      ],
+      "retrieval_hit": 1,
+      "reciprocal_rank": 1.0,
+      "precision_at_k": 0.4,
+      "generated_answer": " In Document 3, Ambedkar defines social democracy as a way of life which recognizes liberty, equality, and fraternity as the principles of life.",
+      "metrics": {
+        "rouge_l": 0.7222222222222222,
+        "bleu": 0.38975749519739833,
+        "cosine_similarity": 0.550591131921198,
+        "faithfulness_proxy": 0.36
+      }
+    },
+    {
+      "id": 24,
+      "question": "What does Ambedkar say about the Constitution in Document 3?",
+      "reference": "It is not a mere lawyers' document but a vehicle of life whose spirit is always the spirit of age.",
+      "reference_doc": "speech3.txt",
+      "retrieved_top_k": [
+        {
+          "chunk_id": "speech3.txt:0",
+          "doc_id": "speech3.txt",
+          "text": "The constitutional remedies for the protection of minorities are of two kinds. First, fundamental rights which are justiciable. Second, directive principles which are not justiciable. The fundamental rights must include the right to equality, the right to\nfreedom, the right against exploitation, and the right to constitutional remedies. These rights are necessary to protect the\nminorities against the tyranny of the majority. The Constitution is not a mere lawyers' document. It is a vehicle of life, and its spirit is always the spirit of age.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech3.txt:0",
+          "doc_id": "speech3.txt",
+          "text": "The constitutional remedies for the protection of minorities are of two kinds. First, fundamental rights which are justiciable. Second, directive principles which are not justiciable. The fundamental rights must include the right to equality, the right to\nfreedom, the right against exploitation, and the right to constitutional remedies. These rights are necessary to protect the\nminorities against the tyranny of the majority. The Constitution is not a mere lawyers' document. It is a vehicle of life, and its spirit is always the spirit of age.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech3.txt:1",
+          "doc_id": "speech3.txt",
+          "text": "The Constitution\nmust provide for economic democracy as well as political democracy. Political democracy cannot last unless there lies at the base\nof it social democracy. What does social democracy mean? It means a way of life which recognizes liberty, equality, and fraternity\nas the principles of life.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech3.txt:1",
+          "doc_id": "speech3.txt",
+          "text": "The Constitution\nmust provide for economic democracy as well as political democracy. Political democracy cannot last unless there lies at the base\nof it social democracy. What does social democracy mean? It means a way of life which recognizes liberty, equality, and fraternity\nas the principles of life.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech6.txt:1",
+          "doc_id": "speech6.txt",
+          "text": "They must enter the government services. They must use political\npower to protect their interests. The emancipation of the untouchables is impossible without political power.",
+          "score": null
+        }
+      ],
+      "retrieval_hit": 1,
+      "reciprocal_rank": 1.0,
+      "precision_at_k": 0.8,
+      "generated_answer": " According to the context provided, Dr. Ambedkar views the Constitution as a \"vehicle of life,\" suggesting that it has a significant role in people's lives. He also emphasizes that for political democracy to last, it must be based on social democracy, which recognizes liberty, equality, and fraternity as its principles. However, the text does not provide specific statements about the Constitution itself in Document 3.",
+      "metrics": {
+        "rouge_l": 0.11627906976744187,
+        "bleu": 0.015546851597799876,
+        "cosine_similarity": 0.3986382745165051,
+        "faithfulness_proxy": 0.039473684210526314
+      }
+    },
+    {
+      "id": 25,
+      "question": "How does Ambedkar characterize the Hindu-Muslim problem in Document 5?",
+      "reference": "Fundamentally a problem of nationalities, not just communities, with two separate nations wanting separate homelands.",
+      "reference_doc": "speech5.txt",
+      "retrieved_top_k": [
+        {
+          "chunk_id": "speech5.txt:0",
+          "doc_id": "speech5.txt",
+          "text": "The Hindu-Muslim problem is fundamentally a problem of nationalities. The Hindus and Muslims are not two communities but\ntwo nations. They have different religions, different cultures, different languages, and different historical backgrounds. The\nMuslims have a consciousness of being a separate nation. They want to have their own homeland, their own national state. The creation of Pakistan is inevitable. The Muslims cannot live under Hindu domination. They must have a separate state where\nthey can develop according to their own culture and civilization. The unity of India is artificial.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech5.txt:0",
+          "doc_id": "speech5.txt",
+          "text": "The Hindu-Muslim problem is fundamentally a problem of nationalities. The Hindus and Muslims are not two communities but\ntwo nations. They have different religions, different cultures, different languages, and different historical backgrounds. The\nMuslims have a consciousness of being a separate nation. They want to have their own homeland, their own national state. The creation of Pakistan is inevitable. The Muslims cannot live under Hindu domination. They must have a separate state where\nthey can develop according to their own culture and civilization. The unity of India is artificial.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech5.txt:1",
+          "doc_id": "speech5.txt",
+          "text": "It was created by the British. Before\nthe British, India was never united. The partition of India is the only solution to the Hindu-Muslim problem.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech5.txt:1",
+          "doc_id": "speech5.txt",
+          "text": "It was created by the British. Before\nthe British, India was never united. The partition of India is the only solution to the Hindu-Muslim problem.",
+          "score": null
+        },
+        {
+          "chunk_id": "speech1.txt:0",
+          "doc_id": "speech1.txt",
+          "text": "The real remedy is to destroy the belief in the sanctity of the shastras. How do you expect to succeed if you allow the shastras to\ncontinue to be held as sacred and infallible? You must take a stand against the scriptures. Either you must stop the practice of\ncaste or you must stop believing in the shastras. You cannot have both. The problem of caste is not a problem of social reform. It\nis a problem of overthrowing the authority of the shastras. So long as people believe in the sanctity of the shastras, they will\nnever be able to get rid of caste.",
+          "score": null
+        }
+      ],
+      "retrieval_hit": 1,
+      "reciprocal_rank": 1.0,
+      "precision_at_k": 0.8,
+      "generated_answer": " Ambedkar characterizes the Hindu-Muslim problem as a problem of nationalities, suggesting that Hindus and Muslims are two separate nations due to their different religions, cultures, languages, and historical backgrounds. He believes that the Muslims have a strong consciousness of being a separate nation and desire their own homeland or national state. According to him, the creation of Pakistan is inevitable as Muslims cannot live under Hindu domination. He also notes that the unity of India is artificial, having been created by the British, and proposes that the partition of India is the only solution to this problem.",
+      "metrics": {
+        "rouge_l": 0.1592920353982301,
+        "bleu": 0.04557436715493651,
+        "cosine_similarity": 0.5142420380589466,
+        "faithfulness_proxy": 0.2897196261682243
+      }
+    }
+  ]
+}

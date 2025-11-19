@@ -1,0 +1,21 @@
+# # Core dependencies
+# langchain==0.1.13
+# langchain-community==0.0.36
+# langchain-core==0.1.30
+# langchain-text-splitters==0.0.1
+
+# # Vector DB and embeddings
+# chromadb==0.5.4
+# sentence-transformers>=2.2.2
+
+# # Ollama bindings
+# ollama>=0.1.0
+
+# Evaluation / NLP
+nltk>=3.8.1
+rouge-score>=0.1.2
+scikit-learn>=1.2.0
+numpy>=1.24.0
+
+# Optional helper for RAG evaluation (if you want)
+# ragas
